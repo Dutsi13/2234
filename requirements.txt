@@ -1,0 +1,4 @@
+aiogram==3.4.1
+telethon==1.34.0
+aiocryptopay==0.3.5
+aiohttp==3.9.3
